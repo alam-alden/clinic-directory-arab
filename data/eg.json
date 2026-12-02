@@ -376,6 +376,14 @@
     "precision": "city",
     "approx": true,
     "source": "OpenStreetMap Nominatim, city level"
+   },
+   "region": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "district": {
+    "ar": "السيدة زينب",
+    "en": "El-Sayeda Zeinab"
    }
   },
   {
@@ -402,6 +410,14 @@
     "precision": "city",
     "approx": true,
     "source": "OpenStreetMap Nominatim, city level"
+   },
+   "region": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "district": {
+    "ar": "باب الخلق",
+    "en": "Bab El-Khalq"
    }
   }
  ],
