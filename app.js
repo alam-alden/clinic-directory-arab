@@ -29,7 +29,7 @@ var T = {
     comingBody: 'لا توجد منشآت موثّقة لهذه الدولة بعد. لن نعرض أي منشأة قبل التحقق من بياناتها من مصدر رسمي.',
     back: '\u2192 كل الدول', backC: '\u2192 العيادات', area: 'منطقتك', km: 'كم من', sample: 'نموذج تجريبي',
     addr: 'العنوان', phone: 'الهاتف', email: 'البريد الإلكتروني', prices: 'قائمة الأسعار',
-    priceNote: 'أسعار تجريبية. في الدليل الحقيقي تؤكدها العيادة بنفسها.', call: 'اتصال', mail: 'بريد إلكتروني',
+    priceNote: 'أسعار تجريبية. في الدليل الحقيقي تؤكدها العيادة بنفسها.', call: 'اتصال', wa: 'واتساب', mail: 'بريد إلكتروني',
     own: 'هل تملك عيادة؟', ownBody: 'الإدراج مجاني ولا يظهر شيء قبل التحقق منه معك.',
     foot: 'لا يُحجز شيء من هذه الصفحة.', other: 'English', otherCode: 'en',
     count: function (n) { return n + ' عيادات تجريبية'; }
@@ -53,7 +53,7 @@ var T = {
     comingBody: 'There are no verified facilities for this country yet. Nothing is shown until its details are checked against an official source.',
     back: '\u2190 All countries', backC: '\u2190 Clinics', area: 'Your area', km: 'km from', sample: 'Sample',
     addr: 'Address', phone: 'Phone', email: 'Email', prices: 'Price list',
-    priceNote: 'Sample prices. In the real directory each clinic confirms its own.', call: 'Call', mail: 'Email',
+    priceNote: 'Sample prices. In the real directory each clinic confirms its own.', call: 'Call', wa: 'WhatsApp', mail: 'Email',
     own: 'Own a clinic?', ownBody: 'Listing is free and nothing appears before it is verified with you.',
     foot: 'Nothing is booked from this page.', other: 'العربية', otherCode: 'ar',
     count: function (n) { return n + ' sample clinics'; }
@@ -142,12 +142,25 @@ function kv(rows) {
   return '<div class="group">' + rows.map(function (r) { return '<div class="kv"><span class="k">' + esc(r[0]) + '</span><span class="v">' + r[1] + '</span></div>'; }).join('') + '</div>';
 }
 
+function firstPhone(p) {
+  var seg = String(p || '').split(/[\/;(]|,|\bor\b/)[0].trim();
+  var plus = /^\+/.test(seg), digits = seg.replace(/\D/g, '');
+  if (digits.length < 7) return null;
+  return { tel: (plus ? '+' : '') + digits, intl: plus, digits: digits };
+}
+function actionBtns(name, p) {
+  var ph = firstPhone(p);
+  if (!ph) return '';
+  var msg = 'السلام عليكم، أود الاستفسار عن مواعيد وخدمات ' + loc(name) + ' (من دليل العيادات).';
+  return '<div class="actions"><a class="btn act-call" href="tel:' + esc(ph.tel) + '">' + t('call') + '</a>' +
+    (ph.intl ? '<a class="btn act-wa" target="_blank" rel="noopener" href="https://wa.me/' + ph.digits + '?text=' + encodeURIComponent(msg) + '">' + t('wa') + '</a>' : '') + '</div>';
+}
+
 function realSheet(d, c) {
-  var tel = telNum((/\+?\d[\d ]{6,}/.exec(c.phone) || [c.phone])[0]);
   return { title: loc(c.name), html: '<p class="fact">' + esc(loc(c.type)) + ' \u00b7 ' + esc(loc(c.city)) + ', ' + esc(loc(d.name)) + '</p>' +
+    actionBtns(c.name, c.phone) +
     kv([[t('addr'), '<bdi>' + esc(c.address) + '</bdi>'], [t('phone'), '<bdi>' + esc(c.phone) + '</bdi>'],
       [t('sourceL'), '<a href="' + esc(c.source) + '" rel="noopener" target="_blank"><bdi>' + esc(c.source.replace(/^https?:\/\//, '')) + '</bdi></a>'], [t('checked'), '<bdi>' + esc(c.verified) + '</bdi>']]) +
-    '<a class="btn" href="tel:' + esc(tel) + '">' + t('call') + '</a>' +
     '<a class="btn tinted" href="#/join">' + t('corr') + '</a>' };
 }
 
