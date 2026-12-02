@@ -24,7 +24,14 @@
    "address": "Queen Noor St, Jabal Amman, Amman 11152 (PO Box 520248)",
    "phone": "+962 6 560 8080",
    "source": "https://www.jordan-hospital.com/about/news/contact.html",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 31.9516,
+    "lon": 35.924,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

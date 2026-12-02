@@ -24,7 +24,14 @@
    "address": "Centre Urbain Nord, 1082 Tunis",
    "phone": "+216 31 336 336",
    "source": "https://www.carthagene.tn/contact-us/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 36.8002,
+    "lon": 10.1858,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   },
   {
    "slug": "clinique-taoufik",
@@ -43,7 +50,14 @@
    "address": "Boulevard du 7 Novembre, 1002 Tunis Belvédère",
    "phone": "+216 71 143 000",
    "source": "https://www.taoufikhospitalsgroup.com/contact/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 36.8002,
+    "lon": 10.1858,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

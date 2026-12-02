@@ -24,7 +24,14 @@
    "address": "New Al Mirqab Street, Fereej Al Nasr, Doha (PO Box 9958)",
    "phone": "+974 4438 4333",
    "source": "https://www.dohaclinichospital.com/en/contact-us",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 25.3109,
+    "lon": 51.5082,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

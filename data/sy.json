@@ -24,7 +24,14 @@
    "address": "دمشق - المجتهد (Al-Mujtahid, Damascus)",
    "phone": "011-4457575",
    "source": "https://www.damascushospital.sy/home/contact",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 33.5131,
+    "lon": 36.3096,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

@@ -24,7 +24,14 @@
    "address": "Al-Zawiya Street, Tripoli",
    "phone": "+218 91 771 6000",
    "source": "https://alkhalil.ly/en/contact-us/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 32.8967,
+    "lon": 13.1778,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

@@ -24,7 +24,14 @@
    "address": "Bausher Street, Al Khuwair, Muscat, Postal Code 133",
    "phone": "+968 2458 3600",
    "source": "https://muscatprivatehospital.com/en/contact/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 23.6124,
+    "lon": 58.5938,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

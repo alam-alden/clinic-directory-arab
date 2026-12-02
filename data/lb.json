@@ -24,7 +24,14 @@
    "address": "Zahar Street, Achrafieh, Beirut",
    "phone": "+961 1 200800",
    "source": "https://www.laumcrh.com/contact-us",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 33.8892,
+    "lon": 35.5026,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

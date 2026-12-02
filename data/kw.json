@@ -24,7 +24,14 @@
    "address": "Sabah Al-Salem, Block 1, Mohammed Tahous Nasser Bin Tahous Street",
    "phone": "+965 2220 7777",
    "source": "https://kuwaithospital.com.kw/contact-us/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 29.2539,
+    "lon": 48.0677,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   },
   {
    "slug": "sidra-kuwait-hospital",
@@ -43,7 +50,14 @@
    "address": "Fourth Ring Road, Riggae Area",
    "phone": "+965 1830000",
    "source": "https://sidrakwhospital.com/contact-us/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 29.3046,
+    "lon": 47.9023,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

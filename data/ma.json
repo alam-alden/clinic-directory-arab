@@ -24,7 +24,14 @@
    "address": "Casablanca (street address not on the page I read)",
    "phone": "+212 5 29 00 44 77",
    "source": "https://www.hck.ma/fr/informations-utiles/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 33.5945,
+    "lon": -7.62,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

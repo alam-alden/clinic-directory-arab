@@ -24,7 +24,14 @@
    "address": "Building No. 62, Dubai Healthcare City, Dubai, PO Box 505240",
    "phone": "+971 4 248 4500",
    "source": "https://www.eshospital.com/contact-us/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 25.0743,
+    "lon": 55.1886,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

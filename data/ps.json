@@ -24,7 +24,14 @@
    "address": "Al-Reehan, Ramallah",
    "phone": "+970 2 294 3200",
    "source": "https://www.iah.ps/contact",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 31.8978,
+    "lon": 35.1924,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

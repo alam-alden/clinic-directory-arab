@@ -24,7 +24,14 @@
    "address": "Ave Maréchal, Djibouti",
    "phone": "+253 21 35 27 10",
    "source": "https://chu.dj/hgp/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 11.5937,
+    "lon": 43.1473,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

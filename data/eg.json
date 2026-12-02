@@ -369,7 +369,14 @@
    "address": "1 Seket Al-Emam Street, El-Madbah El-Kadeem Yard, El-Saida Zenab, Cairo",
    "phone": "+20 2 2535 1500 (hotline 19057)",
    "source": "https://www.57357.org/en/visit",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   },
   {
    "slug": "ahmed-maher-teaching-hospital",
@@ -388,7 +395,14 @@
    "address": "٣٤١ شارع بور سعيد، باب الخلق، القاهرة (341 Port Said St, Bab El Khalq, Cairo)",
    "phone": "02-23914455 / 02-23911838",
    "source": "https://ahmedmaher.gov.eg/contacts/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ],
  "demo_note": true

@@ -24,7 +24,14 @@
    "address": "Road No 3302, Manama",
    "phone": "+973 1782 8282",
    "source": "https://ibnalnafees.com/contact/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 26.2235,
+    "lon": 50.5822,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   },
   {
    "slug": "noor-specialist-hospital",
@@ -43,7 +50,14 @@
    "address": "Building 99, Road 29, Block 329, Manama",
    "phone": "+973 1726 0026",
    "source": "https://nshbahrain.com/contact/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 26.2235,
+    "lon": 50.5822,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

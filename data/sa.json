@@ -24,7 +24,14 @@
    "address": "Al Mughrizat, King Abdullah Rd, Riyadh 12481",
    "phone": "+966 11 521 5555",
    "source": "https://rh.med.sa/en/contact/",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 24.6389,
+    "lon": 46.716,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

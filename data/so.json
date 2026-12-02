@@ -24,7 +24,14 @@
    "address": "Digfer Road, Hodan District, KM4 Area, Mogadishu",
    "phone": "+252 617 633 661",
    "source": "https://kalkaalhospital.so/en/contact",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 2.0349,
+    "lon": 45.3419,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }

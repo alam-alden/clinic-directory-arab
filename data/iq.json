@@ -24,7 +24,14 @@
    "address": "بغداد - الكرادة - نهاية شارع العرصات (Baghdad, Karrada, end of Al-Arasat St)",
    "phone": "+964 771 077 8800",
    "source": "https://yahya-hosp.iq/Contact.aspx",
-   "verified": "2026-12-02"
+   "verified": "2026-12-02",
+   "geo": {
+    "lat": 33.3062,
+    "lon": 44.3872,
+    "precision": "city",
+    "approx": true,
+    "source": "OpenStreetMap Nominatim, city level"
+   }
   }
  ]
 }
