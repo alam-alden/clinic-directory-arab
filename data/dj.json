@@ -1,0 +1,30 @@
+{
+ "code": "DJ",
+ "name": {
+  "ar": "جيبوتي",
+  "en": "Djibouti"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "hopital-general-peltier",
+   "name": {
+    "ar": "Hôpital Général Peltier (CHU de Djibouti)",
+    "en": "Hôpital Général Peltier (CHU de Djibouti)"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "جيبوتي",
+    "en": "Djibouti"
+   },
+   "address": "Ave Maréchal, Djibouti",
+   "phone": "+253 21 35 27 10",
+   "source": "https://chu.dj/hgp/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

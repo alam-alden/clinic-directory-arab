@@ -1,0 +1,30 @@
+{
+ "code": "PS",
+ "name": {
+  "ar": "فلسطين",
+  "en": "Palestine"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "istishari-arab-hospital",
+   "name": {
+    "ar": "Istishari Arab Hospital",
+    "en": "Istishari Arab Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "رام الله",
+    "en": "Ramallah"
+   },
+   "address": "Al-Reehan, Ramallah",
+   "phone": "+970 2 294 3200",
+   "source": "https://www.iah.ps/contact",
+   "verified": "2026-12-02"
+  }
+ ]
+}

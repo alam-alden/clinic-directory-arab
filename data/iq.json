@@ -1,0 +1,30 @@
+{
+ "code": "IQ",
+ "name": {
+  "ar": "العراق",
+  "en": "Iraq"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "yahya-al-ahli-hospital",
+   "name": {
+    "ar": "مستشفى يحيى الأهلي",
+    "en": "Yahya Al-Ahli Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "address": "بغداد - الكرادة - نهاية شارع العرصات (Baghdad, Karrada, end of Al-Arasat St)",
+   "phone": "+964 771 077 8800",
+   "source": "https://yahya-hosp.iq/Contact.aspx",
+   "verified": "2026-12-02"
+  }
+ ]
+}

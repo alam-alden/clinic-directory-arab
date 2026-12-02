@@ -1,0 +1,30 @@
+{
+ "code": "SO",
+ "name": {
+  "ar": "الصومال",
+  "en": "Somalia"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "kalkaal-hospital",
+   "name": {
+    "ar": "Kalkaal Hospital",
+    "en": "Kalkaal Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "مقديشو",
+    "en": "Mogadishu"
+   },
+   "address": "Digfer Road, Hodan District, KM4 Area, Mogadishu",
+   "phone": "+252 617 633 661",
+   "source": "https://kalkaalhospital.so/en/contact",
+   "verified": "2026-12-02"
+  }
+ ]
+}

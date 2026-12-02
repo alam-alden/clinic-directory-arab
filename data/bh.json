@@ -1,0 +1,49 @@
+{
+ "code": "BH",
+ "name": {
+  "ar": "البحرين",
+  "en": "Bahrain"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "ibn-al-nafees-hospital",
+   "name": {
+    "ar": "Ibn Al-Nafees Hospital",
+    "en": "Ibn Al-Nafees Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "المنامة",
+    "en": "Manama"
+   },
+   "address": "Road No 3302, Manama",
+   "phone": "+973 1782 8282",
+   "source": "https://ibnalnafees.com/contact/",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "noor-specialist-hospital",
+   "name": {
+    "ar": "Noor Specialist Hospital",
+    "en": "Noor Specialist Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "المنامة",
+    "en": "Manama"
+   },
+   "address": "Building 99, Road 29, Block 329, Manama",
+   "phone": "+973 1726 0026",
+   "source": "https://nshbahrain.com/contact/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "code": "EG",
+ "name": {
+  "ar": "مصر",
+  "en": "Egypt"
+ },
+ "status": "live",
+ "clinics": [
+  {
+   "slug": "el-nour-dental",
+   "demo": true,
+   "claimed": true,
+   "name": {
+    "ar": "عيادة النور للأسنان",
+    "en": "El Nour Dental Clinic"
+   },
+   "type": {
+    "ar": "أسنان",
+    "en": "Dental"
+   },
+   "blurb": {
+    "ar": "حشو وتجميل أسنان ومواعيد مسائية.",
+    "en": "Fillings, cosmetic dentistry, evening hours."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "كشف واستشارة",
+      "en": "Exam and consultation"
+     },
+     "price": "200"
+    },
+    {
+     "service": {
+      "ar": "تنظيف الجير",
+      "en": "Scaling"
+     },
+     "price": "400"
+    },
+    {
+     "service": {
+      "ar": "حشو تجميلي",
+      "en": "Cosmetic filling"
+     },
+     "price": "from 600"
+    },
+    {
+     "service": {
+      "ar": "تبييض أسنان",
+      "en": "Whitening"
+     },
+     "price": "from 2500"
+    }
+   ],
+   "address": {
+    "ar": "12 شارع عباس العقاد، مدينة نصر، القاهرة",
+    "en": "12 Abbas El Akkad St, Nasr City, Cairo"
+   },
+   "phone": "+20 100 000 0001",
+   "email": "el-nour-dental@example.com",
+   "distances": [
+    0.8,
+    9.4,
+    14.2,
+    4.6,
+    11.8
+   ]
+  },
+  {
+   "slug": "cairo-skin",
+   "demo": true,
+   "claimed": true,
+   "name": {
+    "ar": "مركز القاهرة للجلدية",
+    "en": "Cairo Dermatology Center"
+   },
+   "type": {
+    "ar": "جلدية",
+    "en": "Dermatology"
+   },
+   "blurb": {
+    "ar": "فحوصات جلد وتجميل غير جراحي.",
+    "en": "Skin checks and non-surgical cosmetic care."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "استشارة جلدية",
+      "en": "Dermatology consultation"
+     },
+     "price": "350"
+    },
+    {
+     "service": {
+      "ar": "فحص شامة",
+      "en": "Mole check"
+     },
+     "price": "250"
+    },
+    {
+     "service": {
+      "ar": "تقشير كيميائي",
+      "en": "Chemical peel"
+     },
+     "price": "900"
+    }
+   ],
+   "address": {
+    "ar": "8 شارع 9، المعادي، القاهرة",
+    "en": "8 Street 9, Maadi, Cairo"
+   },
+   "phone": "+20 101 000 0002",
+   "email": "cairo-skin@example.com",
+   "distances": [
+    10.1,
+    1.1,
+    12.6,
+    12.4,
+    18.2
+   ]
+  },
+  {
+   "slug": "haraka-physio",
+   "demo": true,
+   "claimed": false,
+   "name": {
+    "ar": "مركز الحركة للعلاج الطبيعي",
+    "en": "Haraka Physiotherapy Center"
+   },
+   "type": {
+    "ar": "علاج طبيعي",
+    "en": "Physiotherapy"
+   },
+   "blurb": {
+    "ar": "إصابات الملاعب وإعادة التأهيل.",
+    "en": "Sports injuries and rehabilitation."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "تقييم أول",
+      "en": "First assessment"
+     },
+     "price": "300"
+    },
+    {
+     "service": {
+      "ar": "جلسة متابعة",
+      "en": "Follow-up session"
+     },
+     "price": "250"
+    },
+    {
+     "service": {
+      "ar": "مساج علاجي",
+      "en": "Therapeutic massage"
+     },
+     "price": "200"
+    }
+   ],
+   "address": {
+    "ar": "شارع التسعين الشمالي، التجمع الخامس، القاهرة",
+    "en": "North 90th St, Fifth Settlement, Cairo"
+   },
+   "phone": "+20 102 000 0003",
+   "email": "haraka-physio@example.com",
+   "distances": [
+    13.4,
+    12.9,
+    1.6,
+    15.8,
+    24.1
+   ]
+  },
+  {
+   "slug": "clear-vision",
+   "demo": true,
+   "claimed": false,
+   "name": {
+    "ar": "مركز الإبصار للعيون",
+    "en": "Clear Vision Eye Center"
+   },
+   "type": {
+    "ar": "عيون",
+    "en": "Eye care"
+   },
+   "blurb": {
+    "ar": "فحص نظر وعدسات لاصقة ومتابعة نظر الأطفال.",
+    "en": "Eye exams, contact lenses, children's vision."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "فحص نظر",
+      "en": "Eye exam"
+     },
+     "price": "150"
+    },
+    {
+     "service": {
+      "ar": "تركيب عدسات لاصقة",
+      "en": "Contact lens fitting"
+     },
+     "price": "300"
+    }
+   ],
+   "address": {
+    "ar": "45 شارع الحجاز، مصر الجديدة، القاهرة",
+    "en": "45 Hegaz St, Heliopolis, Cairo"
+   },
+   "phone": "+20 103 000 0004",
+   "email": "clear-vision@example.com",
+   "distances": [
+    5.2,
+    13.8,
+    17.4,
+    1.3,
+    9.7
+   ]
+  },
+  {
+   "slug": "family-care",
+   "demo": true,
+   "claimed": true,
+   "name": {
+    "ar": "عيادة الأسرة",
+    "en": "Family Care Clinic"
+   },
+   "type": {
+    "ar": "طب أسرة",
+    "en": "Family medicine"
+   },
+   "blurb": {
+    "ar": "مواعيد باطنة في نفس اليوم وتطعيمات السفر.",
+    "en": "Same-day internal medicine and travel vaccines."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "استشارة باطنة",
+      "en": "Internal medicine consultation"
+     },
+     "price": "250"
+    },
+    {
+     "service": {
+      "ar": "تحاليل دم شاملة",
+      "en": "Full blood panel"
+     },
+     "price": "400"
+    },
+    {
+     "service": {
+      "ar": "تطعيم سفر",
+      "en": "Travel vaccine"
+     },
+     "price": "300"
+    }
+   ],
+   "address": {
+    "ar": "3 شارع شبرا الرئيسي، شبرا، القاهرة",
+    "en": "3 Shubra Main St, Shubra, Cairo"
+   },
+   "phone": "+20 104 000 0005",
+   "email": "family-care@example.com",
+   "distances": [
+    11.6,
+    17.3,
+    23.8,
+    9.4,
+    0.9
+   ]
+  },
+  {
+   "slug": "kids-care",
+   "demo": true,
+   "claimed": false,
+   "name": {
+    "ar": "عيادة الأطفال",
+    "en": "Kids Care Clinic"
+   },
+   "type": {
+    "ar": "أطفال",
+    "en": "Pediatrics"
+   },
+   "blurb": {
+    "ar": "متابعة نمو وتطعيمات ومواعيد مسائية.",
+    "en": "Growth checks, vaccines, evening hours."
+   },
+   "prices": [
+    {
+     "service": {
+      "ar": "كشف أطفال",
+      "en": "Pediatric exam"
+     },
+     "price": "200"
+    },
+    {
+     "service": {
+      "ar": "متابعة نمو",
+      "en": "Growth follow-up"
+     },
+     "price": "150"
+    },
+    {
+     "service": {
+      "ar": "تطعيم",
+      "en": "Vaccine"
+     },
+     "price": "100"
+    }
+   ],
+   "address": {
+    "ar": "22 شارع مصطفى النحاس، مدينة نصر، القاهرة",
+    "en": "22 Mostafa El Nahas St, Nasr City, Cairo"
+   },
+   "phone": "+20 105 000 0006",
+   "email": "kids-care@example.com",
+   "distances": [
+    2.1,
+    8.7,
+    13.1,
+    3.4,
+    12.9
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "ar": "مدينة نصر",
+   "en": "Nasr City"
+  },
+  {
+   "ar": "المعادي",
+   "en": "Maadi"
+  },
+  {
+   "ar": "التجمع الخامس",
+   "en": "Fifth Settlement"
+  },
+  {
+   "ar": "مصر الجديدة",
+   "en": "Heliopolis"
+  },
+  {
+   "ar": "شبرا",
+   "en": "Shubra"
+  }
+ ],
+ "currency": {
+  "ar": "ج.م",
+  "en": "EGP"
+ },
+ "real": [
+  {
+   "slug": "childrens-cancer-hospital-57357",
+   "name": {
+    "ar": "مستشفى سرطان الأطفال 57357",
+    "en": "Children's Cancer Hospital Egypt (57357)"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "address": "1 Seket Al-Emam Street, El-Madbah El-Kadeem Yard, El-Saida Zenab, Cairo",
+   "phone": "+20 2 2535 1500 (hotline 19057)",
+   "source": "https://www.57357.org/en/visit",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "ahmed-maher-teaching-hospital",
+   "name": {
+    "ar": "مستشفى أحمد ماهر التعليمي",
+    "en": "Ahmed Maher Teaching Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "address": "٣٤١ شارع بور سعيد، باب الخلق، القاهرة (341 Port Said St, Bab El Khalq, Cairo)",
+   "phone": "02-23914455 / 02-23911838",
+   "source": "https://ahmedmaher.gov.eg/contacts/",
+   "verified": "2026-12-02"
+  }
+ ],
+ "demo_note": true
+}

@@ -1,0 +1,30 @@
+{
+ "code": "OM",
+ "name": {
+  "ar": "عُمان",
+  "en": "Oman"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "muscat-private-hospital",
+   "name": {
+    "ar": "Muscat Private Hospital",
+    "en": "Muscat Private Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "مسقط",
+    "en": "Muscat"
+   },
+   "address": "Bausher Street, Al Khuwair, Muscat, Postal Code 133",
+   "phone": "+968 2458 3600",
+   "source": "https://muscatprivatehospital.com/en/contact/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

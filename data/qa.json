@@ -1,0 +1,30 @@
+{
+ "code": "QA",
+ "name": {
+  "ar": "قطر",
+  "en": "Qatar"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "doha-clinic-hospital",
+   "name": {
+    "ar": "Doha Clinic Hospital",
+    "en": "Doha Clinic Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "الدوحة",
+    "en": "Doha"
+   },
+   "address": "New Al Mirqab Street, Fereej Al Nasr, Doha (PO Box 9958)",
+   "phone": "+974 4438 4333",
+   "source": "https://www.dohaclinichospital.com/en/contact-us",
+   "verified": "2026-12-02"
+  }
+ ]
+}

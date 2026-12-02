@@ -1,0 +1,30 @@
+{
+ "code": "LB",
+ "name": {
+  "ar": "لبنان",
+  "en": "Lebanon"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "lau-medical-center-rizk-hospital",
+   "name": {
+    "ar": "LAU Medical Center - Rizk Hospital",
+    "en": "LAU Medical Center - Rizk Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "بيروت",
+    "en": "Beirut"
+   },
+   "address": "Zahar Street, Achrafieh, Beirut",
+   "phone": "+961 1 200800",
+   "source": "https://www.laumcrh.com/contact-us",
+   "verified": "2026-12-02"
+  }
+ ]
+}

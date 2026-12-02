@@ -1,0 +1,30 @@
+{
+ "code": "DZ",
+ "name": {
+  "ar": "الجزائر",
+  "en": "Algeria"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "chu-mustapha",
+   "name": {
+    "ar": "CHU Mustapha (Centre Hospitalo-Universitaire Mustapha)",
+    "en": "CHU Mustapha (Centre Hospitalo-Universitaire Mustapha)"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "الجزائر العاصمة",
+    "en": "Algiers"
+   },
+   "address": "Place du 1er Mai 1945, Sidi M'Hamed, Alger 16000",
+   "phone": "+213 23 55 96 80",
+   "source": "https://www.chu-mustapha.dz/contact/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

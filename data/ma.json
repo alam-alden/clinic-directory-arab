@@ -1,0 +1,30 @@
+{
+ "code": "MA",
+ "name": {
+  "ar": "المغرب",
+  "en": "Morocco"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "cheikh-khalifa-international-university-hospital",
+   "name": {
+    "ar": "Cheikh Khalifa International University Hospital",
+    "en": "Cheikh Khalifa International University Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "الدار البيضاء",
+    "en": "Casablanca"
+   },
+   "address": "Casablanca (street address not on the page I read)",
+   "phone": "+212 5 29 00 44 77",
+   "source": "https://www.hck.ma/fr/informations-utiles/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

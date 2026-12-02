@@ -1,0 +1,30 @@
+{
+ "code": "SA",
+ "name": {
+  "ar": "السعودية",
+  "en": "Saudi Arabia"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "riyadh-hospital",
+   "name": {
+    "ar": "Riyadh Hospital",
+    "en": "Riyadh Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "الرياض",
+    "en": "Riyadh"
+   },
+   "address": "Al Mughrizat, King Abdullah Rd, Riyadh 12481",
+   "phone": "+966 11 521 5555",
+   "source": "https://rh.med.sa/en/contact/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

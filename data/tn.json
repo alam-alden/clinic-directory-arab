@@ -1,0 +1,49 @@
+{
+ "code": "TN",
+ "name": {
+  "ar": "تونس",
+  "en": "Tunisia"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "carthagene-international-hospital",
+   "name": {
+    "ar": "Carthagene International Hospital Center",
+    "en": "Carthagene International Hospital Center"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "تونس",
+    "en": "Tunis"
+   },
+   "address": "Centre Urbain Nord, 1082 Tunis",
+   "phone": "+216 31 336 336",
+   "source": "https://www.carthagene.tn/contact-us/",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "clinique-taoufik",
+   "name": {
+    "ar": "Clinique Taoufik",
+    "en": "Clinique Taoufik"
+   },
+   "type": {
+    "en": "Clinic",
+    "ar": "عيادة / مصحة"
+   },
+   "city": {
+    "ar": "تونس",
+    "en": "Tunis"
+   },
+   "address": "Boulevard du 7 Novembre, 1002 Tunis Belvédère",
+   "phone": "+216 71 143 000",
+   "source": "https://www.taoufikhospitalsgroup.com/contact/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

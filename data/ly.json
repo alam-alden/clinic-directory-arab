@@ -1,0 +1,30 @@
+{
+ "code": "LY",
+ "name": {
+  "ar": "ليبيا",
+  "en": "Libya"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "alkhalil-hospital",
+   "name": {
+    "ar": "Alkhalil Hospital",
+    "en": "Alkhalil Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "طرابلس",
+    "en": "Tripoli"
+   },
+   "address": "Al-Zawiya Street, Tripoli",
+   "phone": "+218 91 771 6000",
+   "source": "https://alkhalil.ly/en/contact-us/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

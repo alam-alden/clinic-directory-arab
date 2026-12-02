@@ -1,0 +1,200 @@
+[
+ {
+  "code": "DZ",
+  "name": {
+   "ar": "الجزائر",
+   "en": "Algeria"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "BH",
+  "name": {
+   "ar": "البحرين",
+   "en": "Bahrain"
+  },
+  "status": "live",
+  "real": 2
+ },
+ {
+  "code": "KM",
+  "name": {
+   "ar": "جزر القمر",
+   "en": "Comoros"
+  },
+  "status": "coming",
+  "real": 0
+ },
+ {
+  "code": "DJ",
+  "name": {
+   "ar": "جيبوتي",
+   "en": "Djibouti"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "EG",
+  "name": {
+   "ar": "مصر",
+   "en": "Egypt"
+  },
+  "status": "live",
+  "real": 2
+ },
+ {
+  "code": "IQ",
+  "name": {
+   "ar": "العراق",
+   "en": "Iraq"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "JO",
+  "name": {
+   "ar": "الأردن",
+   "en": "Jordan"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "KW",
+  "name": {
+   "ar": "الكويت",
+   "en": "Kuwait"
+  },
+  "status": "live",
+  "real": 2
+ },
+ {
+  "code": "LB",
+  "name": {
+   "ar": "لبنان",
+   "en": "Lebanon"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "LY",
+  "name": {
+   "ar": "ليبيا",
+   "en": "Libya"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "MR",
+  "name": {
+   "ar": "موريتانيا",
+   "en": "Mauritania"
+  },
+  "status": "coming",
+  "real": 0
+ },
+ {
+  "code": "MA",
+  "name": {
+   "ar": "المغرب",
+   "en": "Morocco"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "OM",
+  "name": {
+   "ar": "عُمان",
+   "en": "Oman"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "PS",
+  "name": {
+   "ar": "فلسطين",
+   "en": "Palestine"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "QA",
+  "name": {
+   "ar": "قطر",
+   "en": "Qatar"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "SA",
+  "name": {
+   "ar": "السعودية",
+   "en": "Saudi Arabia"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "SO",
+  "name": {
+   "ar": "الصومال",
+   "en": "Somalia"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "SD",
+  "name": {
+   "ar": "السودان",
+   "en": "Sudan"
+  },
+  "status": "coming",
+  "real": 0
+ },
+ {
+  "code": "SY",
+  "name": {
+   "ar": "سوريا",
+   "en": "Syria"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "TN",
+  "name": {
+   "ar": "تونس",
+   "en": "Tunisia"
+  },
+  "status": "live",
+  "real": 2
+ },
+ {
+  "code": "AE",
+  "name": {
+   "ar": "الإمارات",
+   "en": "United Arab Emirates"
+  },
+  "status": "live",
+  "real": 1
+ },
+ {
+  "code": "YE",
+  "name": {
+   "ar": "اليمن",
+   "en": "Yemen"
+  },
+  "status": "live",
+  "real": 1
+ }
+]

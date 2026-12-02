@@ -1,0 +1,30 @@
+{
+ "code": "AE",
+ "name": {
+  "ar": "الإمارات",
+  "en": "United Arab Emirates"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "emirates-specialty-hospital",
+   "name": {
+    "ar": "Emirates Specialty Hospital",
+    "en": "Emirates Specialty Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   "address": "Building No. 62, Dubai Healthcare City, Dubai, PO Box 505240",
+   "phone": "+971 4 248 4500",
+   "source": "https://www.eshospital.com/contact-us/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "code": "KW",
+ "name": {
+  "ar": "الكويت",
+  "en": "Kuwait"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "kuwait-hospital",
+   "name": {
+    "ar": "Kuwait Hospital",
+    "en": "Kuwait Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "صباح السالم",
+    "en": "Sabah Al-Salem"
+   },
+   "address": "Sabah Al-Salem, Block 1, Mohammed Tahous Nasser Bin Tahous Street",
+   "phone": "+965 2220 7777",
+   "source": "https://kuwaithospital.com.kw/contact-us/",
+   "verified": "2026-12-02"
+  },
+  {
+   "slug": "sidra-kuwait-hospital",
+   "name": {
+    "ar": "Sidra Kuwait Hospital",
+    "en": "Sidra Kuwait Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "الرقعي",
+    "en": "Riggae"
+   },
+   "address": "Fourth Ring Road, Riggae Area",
+   "phone": "+965 1830000",
+   "source": "https://sidrakwhospital.com/contact-us/",
+   "verified": "2026-12-02"
+  }
+ ]
+}

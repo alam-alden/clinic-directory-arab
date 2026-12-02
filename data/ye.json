@@ -1,0 +1,30 @@
+{
+ "code": "YE",
+ "name": {
+  "ar": "اليمن",
+  "en": "Yemen"
+ },
+ "status": "live",
+ "clinics": [],
+ "real": [
+  {
+   "slug": "alkhazzan-hospital",
+   "name": {
+    "ar": "مستشفى الخزّان",
+    "en": "Alkhazzan Hospital"
+   },
+   "type": {
+    "en": "Hospital",
+    "ar": "مستشفى"
+   },
+   "city": {
+    "ar": "صنعاء",
+    "en": "Sanaa"
+   },
+   "address": "Sanaa, Yemen (street not published on the contact page)",
+   "phone": "+967 773 737 306",
+   "source": "https://alkhazzanhospital.com/contact",
+   "verified": "2026-12-02"
+  }
+ ]
+}
