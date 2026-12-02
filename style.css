@@ -148,3 +148,19 @@ h1 { font-weight: 800; line-height: 1.22; } h2, h3 { font-weight: 800; line-heig
 .btn, .pill, .map-close, .map-tap span, .pin-card a, .segmented button[aria-selected="true"], .nav-act { font-weight: 700; }
 .segmented button, .pin-count { font-weight: 600; }
 .pin-card, .segmented button, .pill { line-height: 1.4; }
+
+/* Country cards, matched to qalabi .pkg template cards */
+.cgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 0 16px; align-items: stretch; }
+@media (min-width: 700px) { .cgrid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+.pkg { background: #fff; border: 1px solid #e3e3de; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; height: 100%; text-decoration: none; color: #12141a; transition: border-color .15s, transform .15s; }
+.pkg:hover { border-color: #d3d3cd; transform: translateY(-1px); }
+.pkg .cover { aspect-ratio: 16/10; border-bottom: 1px solid #e3e3de; display: flex; align-items: center; justify-content: center; background: radial-gradient(120% 120% at 15% 10%, #ffffff 0%, #f0f1f5 45%, #e7e9f1 100%); }
+.pkg .flag { font-size: 44px; line-height: 1.2; }
+.pkg .pbody { padding: 12px 14px 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; flex: 1; }
+.pkg .ptitle { font-size: 20px; font-weight: 800; line-height: 1.4; letter-spacing: -.3px; }
+.badge { font-size: 11.5px; font-weight: 700; line-height: 1.5; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+.badge.live { background: #e8f6f0; color: #0f8a5f; }
+.badge.soon { background: #fff0ec; color: #c23d22; }
+.pkg.dim { opacity: 1; }
+@media (prefers-color-scheme: dark) { .pkg { background: #fff; } }
+.pkg .word { font-size: 30px; font-weight: 800; letter-spacing: 1px; color: #2b3040; direction: ltr; line-height: 1.3; }

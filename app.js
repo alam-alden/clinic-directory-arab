@@ -101,9 +101,9 @@ function homeView() {
     '<div class="mapwrap" id="mapwrap"><div id="map" class="map" dir="ltr"></div><button type="button" class="map-tap" id="map-tap" aria-label="' + esc(t('expand')) + '"><span>' + t('expand') + '</span></button><button type="button" class="map-close" id="map-close" hidden>' + t('done') + '</button></div>' +
     '<p class="foot"><span id="map-status"></span> <button type="button" class="pill" id="use-loc">' + t('useLoc') + '</button><br>' + t('mapNote') + '</p>' +
     '<div id="nearby"></div>' +
-    '<h2 class="sect">' + t('countriesH') + '</h2><div class="group">' + countries.map(function (c) {
-      return '<a class="row-link' + (c.real ? '' : ' dim') + '" href="#/c/' + c.code.toLowerCase() + '"><span class="row-main"><span class="row-title">' + esc(loc(c.name)) + '</span></span>' +
-        '<span class="row-detail">' + (c.real ? t('nfac')(c.real) : t('coming')) + '</span><span class="chev"></span></a>';
+    '<h2 class="sect">' + t('countriesH') + '</h2><div class="cgrid">' + countries.map(function (c) {
+      return '<a class="pkg' + (c.real ? '' : ' dim') + '" href="#/c/' + c.code.toLowerCase() + '"><span class="cover"><span class="word" aria-hidden="true">' + c.code.toUpperCase() + '</span></span>' +
+        '<span class="pbody"><span class="ptitle">' + esc(loc(c.name)) + '</span><span class="badge ' + (c.real ? 'live' : 'soon') + '">' + (c.real ? t('nfac')(c.real) : t('coming')) + '</span></span></a>';
     }).join('') + '</div>' +
     '<p class="foot">' + t('warn') + '</p>' +
     '<div class="group"><a class="row-link accent" href="#/join"><span class="row-main"><span class="row-title">' + t('joinT') + '</span></span><span class="chev"></span></a></div>' +
