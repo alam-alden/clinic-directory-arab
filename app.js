@@ -21,8 +21,8 @@ var T = {
     cityT: 'منشآت في', approxKm: 'تقريبًا', noMatch: 'لا نتائج', kCountry: 'دولة', kCity: 'مدينة', kFac: 'منشأة', facHere: 'منشأة هنا',
     sourceL: 'المصدر الرسمي', checked: 'تم الاطلاع', real: 'منشآت', realH: 'منشآت من مصادرها الرسمية', sampleH: 'عيادات تجريبية (وهمية)',
     sampleWarn: 'هذه العيادات نماذج وهمية للعرض فقط وليست حقيقية.', corr: 'طلب تصحيح أو إزالة', nfac: function (n) { return n + ' منشأة'; },
-    joinT: 'أضف عيادتك مجانًا', joinLede: 'املأ بيانات عيادتك وستصلنا مباشرة. لا تظهر قبل أن نراجعها ونتأكد منها معك.',
-    fName: 'اسم العيادة', fType: 'النوع', fCountry: 'الدولة', fCity: 'المدينة', fAddr: 'العنوان', fPhone: 'الهاتف', fEmail: 'البريد الإلكتروني',
+    joinT: 'سجّل عيادتك', joinLede: 'املأ بيانات عيادتك وستصلنا مباشرة. لا تظهر قبل أن نراجعها ونتأكد منها معك.',
+    fName: 'اسم العيادة', fType: 'النوع', fCountry: 'الدولة', fCity: 'المدينة', fRegion: 'المنطقة', regGov: 'المحافظات', regArea: 'مناطق القاهرة الكبرى', regPick: 'اختر المنطقة', regionL: 'المنطقة', fAddr: 'العنوان', fPhone: 'الهاتف', fEmail: 'البريد الإلكتروني',
     fWeb: 'الموقع الرسمي (إن وجد)', fPrices: 'الأسعار، سطر لكل خدمة', fConsent: 'أوافق على إدراج هذه العيادة بالبيانات أعلاه في الدليل، ويمكنني طلب إزالتها في أي وقت.',
     send: 'أرسل', sending: 'جارٍ الإرسال...', sentOk: 'تم الإرسال. سنراجع بياناتك ونتواصل معك.', sentFail: 'لم يُرسل الطلب. حاول مرة أخرى بعد قليل.', missing: 'أكمل: الاسم، الدولة، العنوان، وسيلة تواصل، والموافقة.',
     coming: 'قريبًا', demo: 'بيانات تجريبية', live: 'متاح', n0: 'لا توجد عيادات بعد',
@@ -46,7 +46,7 @@ var T = {
     sourceL: 'Official source', checked: 'Checked', real: 'facilities', realH: 'Facilities from their official sources', sampleH: 'Sample clinics (invented)',
     sampleWarn: 'These clinics are invented samples for demonstration. They are not real.', corr: 'Request a correction or removal', nfac: function (n) { return n + (n === 1 ? ' facility' : ' facilities'); },
     joinT: 'List your clinic for free', joinLede: 'Fill in your clinic details and they reach us directly. Nothing is shown before we review it and confirm with you.',
-    fName: 'Clinic name', fType: 'Type', fCountry: 'Country', fCity: 'City', fAddr: 'Address', fPhone: 'Phone', fEmail: 'Email',
+    fName: 'Clinic name', fType: 'Type', fCountry: 'Country', fCity: 'City', fRegion: 'Region', regGov: 'Governorates', regArea: 'Greater Cairo areas', regPick: 'Choose a region', regionL: 'Region', fAddr: 'Address', fPhone: 'Phone', fEmail: 'Email',
     fWeb: 'Official website (if any)', fPrices: 'Prices (one service per line)', fConsent: 'I agree to list this clinic with the details above in the directory, and I can ask for removal at any time.',
     send: 'Send', sending: 'Sending...', sentOk: 'Sent. We will review your details and get back to you.', sentFail: 'The request was not sent. Please try again shortly.', missing: 'Please complete: name, country, address, a contact, and consent.',
     coming: 'Coming soon', demo: 'Sample data', live: 'Live', n0: 'No clinics yet',
@@ -159,8 +159,8 @@ function actionBtns(name, p) {
 function realSheet(d, c) {
   return { title: loc(c.name), html: '<p class="fact">' + esc(loc(c.type)) + ' \u00b7 ' + esc(loc(c.city)) + ', ' + esc(loc(d.name)) + '</p>' +
     actionBtns(c.name, c.phone) +
-    kv([[t('addr'), '<bdi>' + esc(c.address) + '</bdi>'], [t('phone'), '<bdi>' + esc(c.phone) + '</bdi>'],
-      [t('sourceL'), '<a href="' + esc(c.source) + '" rel="noopener" target="_blank"><bdi>' + esc(c.source.replace(/^https?:\/\//, '')) + '</bdi></a>'], [t('checked'), '<bdi>' + esc(c.verified) + '</bdi>']]) +
+    kv((c.region ? [[t('regionL'), esc(loc(c.region) + (c.district ? ' \u00b7 ' + loc(c.district) : ''))]] : []).concat([[t('addr'), '<bdi>' + esc(c.address) + '</bdi>'], [t('phone'), '<bdi>' + esc(c.phone) + '</bdi>'],
+      [t('sourceL'), '<a href="' + esc(c.source) + '" rel="noopener" target="_blank"><bdi>' + esc(c.source.replace(/^https?:\/\//, '')) + '</bdi></a>'], [t('checked'), '<bdi>' + esc(c.verified) + '</bdi>']])) +
     '<a class="btn tinted" href="#/join">' + t('corr') + '</a>' };
 }
 
@@ -177,11 +177,17 @@ function sampleSheet(d, c) {
 function irow(label, input) { return '<label class="irow"><span class="ilabel">' + esc(label) + '</span>' + input + '</label>'; }
 function inp(name, type) { return '<input name="' + name + '" type="' + (type || 'text') + '" autocomplete="off">'; }
 
+var EG_AREAS = [['مدينة نصر','Nasr City'],['المعادي','Maadi'],['التجمع الخامس','Fifth Settlement'],['مصر الجديدة','Heliopolis'],['شبرا','Shubra']];
+var EG_GOV = [['القاهرة','Cairo'],['الجيزة','Giza'],['الإسكندرية','Alexandria'],['القليوبية','Qalyubia'],['بورسعيد','Port Said'],['السويس','Suez'],['الدقهلية','Dakahlia'],['الشرقية','Sharqia'],['الغربية','Gharbia'],['المنوفية','Monufia'],['البحيرة','Beheira'],['كفر الشيخ','Kafr El-Sheikh'],['دمياط','Damietta'],['الإسماعيلية','Ismailia'],['شمال سيناء','North Sinai'],['جنوب سيناء','South Sinai'],['الفيوم','Faiyum'],['بني سويف','Beni Suef'],['المنيا','Minya'],['أسيوط','Assiut'],['سوهاج','Sohag'],['قنا','Qena'],['الأقصر','Luxor'],['أسوان','Aswan'],['البحر الأحمر','Red Sea'],['الوادي الجديد','New Valley'],['مطروح','Matrouh']];
+function regionSelect() {
+  var o = function (r) { return '<option value="' + esc(r[1]) + '">' + esc(lang === 'ar' ? r[0] : r[1]) + '</option>'; };
+  return '<select name="region"><option value="">' + esc(t('regPick')) + '</option><optgroup label="' + esc(t('regArea')) + '">' + EG_AREAS.map(o).join('') + '</optgroup><optgroup label="' + esc(t('regGov')) + '">' + EG_GOV.map(o).join('') + '</optgroup></select>';
+}
 function joinSheet() {
   return { title: t('joinT'), html: '<p class="lede">' + t('joinLede') + '</p><form id="join-form" novalidate><div class="group">' +
     irow(t('fName'), inp('name')) + irow(t('fType'), inp('type')) +
     irow(t('fCountry'), '<select name="country">' + countries.map(function (c) { return '<option value="' + esc(c.name.en) + '">' + esc(loc(c.name)) + '</option>'; }).join('') + '</select>') +
-    irow(t('fCity'), inp('city')) + irow(t('fAddr'), inp('address')) + irow(t('fPhone'), inp('phone', 'tel')) + irow(t('fEmail'), inp('email', 'email')) + irow(t('fWeb'), inp('website', 'url')) +
+    '<div id="regrow" hidden>' + irow(t('fRegion'), regionSelect()) + '</div><div id="cityrow">' + irow(t('fCity'), inp('city')) + '</div>' + irow(t('fAddr'), inp('address')) + irow(t('fPhone'), inp('phone', 'tel')) + irow(t('fEmail'), inp('email', 'email')) + irow(t('fWeb'), inp('website', 'url')) +
     '</div><h2 class="sect">' + t('fPrices') + '</h2><div class="group"><textarea name="prices" rows="3" class="ta"></textarea></div>' +
     '<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">' +
     '<div class="group"><label class="irow switchrow"><span class="ilabel wrap">' + t('fConsent') + '</span><input type="checkbox" name="consent" class="switch"></label></div>' +
@@ -448,15 +454,16 @@ document.addEventListener('submit', function (e) {
   e.preventDefault();
   var f = e.target, msg = document.getElementById('join-msg'), btn = document.getElementById('join-send');
   var v = function (n) { return (f.elements[n].value || '').trim(); };
+  if (f.elements.country.value === 'Egypt' && !v('region')) { msg.hidden = false; msg.textContent = t('missing'); return; }
   if (!v('name') || !v('address') || !(v('phone') || v('email')) || !f.elements.consent.checked) { msg.hidden = false; msg.textContent = t('missing'); return; }
   btn.disabled = true; msg.hidden = false; msg.textContent = t('sending');
   var body = { access_key: FORM_KEY, subject: 'New clinic listing request: ' + v('name'), from_name: 'Clinic directory',
-    name: v('name'), type: v('type'), country: v('country'), city: v('city'), address: v('address'), phone: v('phone'), email: v('email'),
+    name: v('name'), type: v('type'), country: v('country'), city: (f.elements.country.value === 'Egypt' && v('region')) ? v('region') : v('city'), region: f.elements.country.value === 'Egypt' ? v('region') : '', address: v('address'), phone: v('phone'), email: v('email'),
     website: v('website'), prices: v('prices'), consent: 'yes', page_language: lang, botcheck: f.elements.botcheck.checked ? 'on' : '' };
   fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
     .then(function (r) { return r.json(); })
     .then(function (j) {
-      if (j && j.success) { f.reset(); msg.textContent = t('sentOk'); }
+      if (j && j.success) { f.reset(); syncRegion(f); msg.textContent = t('sentOk'); }
       else { msg.textContent = t('sentFail'); }
     })
     .catch(function () { msg.textContent = t('sentFail'); })
@@ -464,6 +471,11 @@ document.addEventListener('submit', function (e) {
 });
 
 
+function syncRegion(f) {
+  var eg = f.elements.country.value === 'Egypt', rr = document.getElementById('regrow'), cr = document.getElementById('cityrow');
+  if (rr) rr.hidden = !eg; if (cr) cr.hidden = eg;
+}
+document.addEventListener('change', function (e) { if (e.target.name === 'country' && e.target.form && e.target.form.id === 'join-form') syncRegion(e.target.form); });
 document.addEventListener('click', function (e) {
   var el = e.target.closest('[data-lang], [data-area], [data-seg], [data-back], [data-close]');
   if (!el) return;
