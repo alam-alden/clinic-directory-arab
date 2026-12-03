@@ -107,7 +107,8 @@ function homeView() {
     }).join('') + '</div>' +
     '<p class="foot">' + t('warn') + '</p>' +
     '<div class="group"><a class="row-link accent" href="#/join"><span class="row-main"><span class="row-title">' + t('joinT') + '</span></span><span class="chev"></span></a></div>' +
-    '<p class="foot">' + t('foot') + '</p>';
+    '<p class="foot">' + t('foot') + '</p>' +
+    '<p class="foot"><a href="https://qalabi.github.io/clinic-directory-world/">' + (lang === 'ar' ? 'الدليل العالمي' : 'World directory') + '</a> \u00b7 <a href="https://qalabi.github.io/clinic-directory/">' + (lang === 'ar' ? 'نسخة القاهرة التجريبية' : 'Cairo demo') + '</a></p>';
 }
 
 function countryView(d) {
