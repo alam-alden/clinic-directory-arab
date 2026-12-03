@@ -6,7 +6,9 @@
    "en": "Algeria"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 28,
+  "lon": 2.6
  },
  {
   "code": "BH",
@@ -15,7 +17,9 @@
    "en": "Bahrain"
   },
   "status": "live",
-  "real": 2
+  "real": 2,
+  "lat": 26.05,
+  "lon": 50.55
  },
  {
   "code": "KM",
@@ -24,7 +28,9 @@
    "en": "Comoros"
   },
   "status": "coming",
-  "real": 0
+  "real": 0,
+  "lat": -11.8,
+  "lon": 43.3
  },
  {
   "code": "DJ",
@@ -33,7 +39,9 @@
    "en": "Djibouti"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 11.8,
+  "lon": 42.6
  },
  {
   "code": "EG",
@@ -42,7 +50,9 @@
    "en": "Egypt"
   },
   "status": "live",
-  "real": 2
+  "real": 2,
+  "lat": 26.8,
+  "lon": 30.2
  },
  {
   "code": "IQ",
@@ -51,7 +61,9 @@
    "en": "Iraq"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 33,
+  "lon": 43.7
  },
  {
   "code": "JO",
@@ -60,7 +72,9 @@
    "en": "Jordan"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 31.2,
+  "lon": 36.5
  },
  {
   "code": "KW",
@@ -69,7 +83,9 @@
    "en": "Kuwait"
   },
   "status": "live",
-  "real": 2
+  "real": 2,
+  "lat": 29.3,
+  "lon": 47.6
  },
  {
   "code": "LB",
@@ -78,7 +94,9 @@
    "en": "Lebanon"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 33.9,
+  "lon": 35.9
  },
  {
   "code": "LY",
@@ -87,7 +105,9 @@
    "en": "Libya"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 27,
+  "lon": 17
  },
  {
   "code": "MR",
@@ -96,7 +116,9 @@
    "en": "Mauritania"
   },
   "status": "coming",
-  "real": 0
+  "real": 0,
+  "lat": 20.3,
+  "lon": -10.9
  },
  {
   "code": "MA",
@@ -105,7 +127,9 @@
    "en": "Morocco"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 31.8,
+  "lon": -6.5
  },
  {
   "code": "OM",
@@ -114,7 +138,9 @@
    "en": "Oman"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 20.6,
+  "lon": 56.1
  },
  {
   "code": "PS",
@@ -123,7 +149,9 @@
    "en": "Palestine"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 31.9,
+  "lon": 35.2
  },
  {
   "code": "QA",
@@ -132,7 +160,9 @@
    "en": "Qatar"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 25.3,
+  "lon": 51.2
  },
  {
   "code": "SA",
@@ -141,7 +171,9 @@
    "en": "Saudi Arabia"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 24,
+  "lon": 45
  },
  {
   "code": "SO",
@@ -150,7 +182,9 @@
    "en": "Somalia"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 5.2,
+  "lon": 46.2
  },
  {
   "code": "SD",
@@ -159,7 +193,9 @@
    "en": "Sudan"
   },
   "status": "coming",
-  "real": 0
+  "real": 0,
+  "lat": 15.6,
+  "lon": 30
  },
  {
   "code": "SY",
@@ -168,7 +204,9 @@
    "en": "Syria"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 35,
+  "lon": 38.5
  },
  {
   "code": "TN",
@@ -177,7 +215,9 @@
    "en": "Tunisia"
   },
   "status": "live",
-  "real": 2
+  "real": 2,
+  "lat": 34,
+  "lon": 9.5
  },
  {
   "code": "AE",
@@ -186,7 +226,9 @@
    "en": "United Arab Emirates"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 24.3,
+  "lon": 54.3
  },
  {
   "code": "YE",
@@ -195,6 +237,8 @@
    "en": "Yemen"
   },
   "status": "live",
-  "real": 1
+  "real": 1,
+  "lat": 15.6,
+  "lon": 47.6
  }
 ]
