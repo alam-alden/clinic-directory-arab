@@ -170,3 +170,10 @@ h1 { font-weight: 800; line-height: 1.22; } h2, h3 { font-weight: 800; line-heig
 .actions .btn:only-child { grid-column: 1 / -1; }
 .actions .act-wa { background: #128c4a; }
 [hidden] { display: none !important; }
+
+/* world map country cards */
+.ccard { position: absolute; transform: translate(-50%, -50%); background: #fff; border: 1px solid #e3e3de; border-radius: 8px; padding: 1px 7px; font-size: 11.5px; font-weight: 700; line-height: 1.6; white-space: nowrap; color: #12141a; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer; }
+.ccard b { color: #fff; background: #007aff; border-radius: 999px; padding: 0 5px; font-size: 10.5px; margin-inline-start: 3px; }
+.ccard.soon { color: #868c96; font-weight: 600; }
+.is-full .ccard { font-size: 13px; padding: 3px 9px; }
+#bk-form .btn { margin-top: 12px; }
