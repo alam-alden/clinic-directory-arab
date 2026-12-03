@@ -22,14 +22,14 @@ var T = {
     sourceL: 'المصدر الرسمي', checked: 'تم الاطلاع', real: 'منشآت', realH: 'منشآت من مصادرها الرسمية', sampleH: 'عيادات تجريبية (وهمية)',
     sampleWarn: 'هذه العيادات نماذج وهمية للعرض فقط وليست حقيقية.', corr: 'طلب تصحيح أو إزالة', nfac: function (n) { return n + ' منشأة'; },
     joinT: 'سجّل عيادتك', joinLede: 'املأ بيانات عيادتك وستصلنا مباشرة. لا تظهر قبل أن نراجعها ونتأكد منها معك.',
-    fName: 'اسم العيادة', fType: 'النوع', fCountry: 'الدولة', fCity: 'المدينة', fRegion: 'المنطقة', regGov: 'المحافظات', regArea: 'مناطق القاهرة الكبرى', regPick: 'اختر المنطقة', regionL: 'المنطقة', fAddr: 'العنوان', fPhone: 'الهاتف', fEmail: 'البريد الإلكتروني',
+    fName: 'اسم العيادة', fType: 'النوع', fCountry: 'الدولة', fCity: 'المدينة', fHood: 'الحي والمنطقة (مثال: الخرطوم، أركويت، مربع 63)', fServ: 'الخدمات (افصل بينها بفاصلة)', fRegion: 'المنطقة', regGov: 'المحافظات', regArea: 'مناطق القاهرة الكبرى', regPick: 'اختر المنطقة', regionL: 'المنطقة', fAddr: 'العنوان', fPhone: 'الهاتف', fEmail: 'البريد الإلكتروني',
     fWeb: 'الموقع الرسمي (إن وجد)', fPrices: 'الأسعار، سطر لكل خدمة', fConsent: 'أوافق على إدراج هذه العيادة بالبيانات أعلاه في الدليل، ويمكنني طلب إزالتها في أي وقت.',
     send: 'أرسل', sending: 'جارٍ الإرسال...', sentOk: 'تم الإرسال. سنراجع بياناتك ونتواصل معك.', sentFail: 'لم يُرسل الطلب. حاول مرة أخرى بعد قليل.', missing: 'أكمل: الاسم، الدولة، العنوان، وسيلة تواصل، والموافقة.',
     coming: 'قريبًا', demo: 'بيانات تجريبية', live: 'متاح', n0: 'لا توجد عيادات بعد',
     comingBody: 'لا توجد منشآت موثّقة لهذه الدولة بعد. لن نعرض أي منشأة قبل التحقق من بياناتها من مصدر رسمي.',
     back: '\u2192 كل الدول', backC: '\u2192 العيادات', area: 'منطقتك', km: 'كم من', sample: 'نموذج تجريبي',
     addr: 'العنوان', phone: 'الهاتف', email: 'البريد الإلكتروني', prices: 'قائمة الأسعار',
-    priceNote: 'أسعار تجريبية. في الدليل الحقيقي تؤكدها العيادة بنفسها.', call: 'اتصال', wa: 'واتساب', mail: 'بريد إلكتروني',
+    priceNote: 'أسعار تجريبية. في الدليل الحقيقي تؤكدها العيادة بنفسها.', bkSent: 'فُتح واتساب برسالة جاهزة. الطلب لا يصل للعيادة إلا بعد أن ترسله أنت، ويبقى طلبًا حتى ترد العيادة.', bkName: 'اسمك', bkPhone: 'رقم هاتفك', bkH: 'طلب حجز', bkReq: 'هذا طلب وليس حجزًا مؤكدًا', bkNote: 'العيادة ستؤكد الموعد أو ترفضه بنفسها. لا نملك جدول مواعيدها ولا نحفظ بياناتك.', bkDay: 'اليوم', bkTime: 'الوقت', bkSend: 'أرسل طلب الحجز', bkMissing: 'اختر اليوم والوقت واكتب اسمك ورقمك.', bkFoot: 'يفتح واتساب برسالة جاهزة تعدّلها وترسلها بنفسك من هاتفك. إن لم يكن هذا الرقم على واتساب فاتصل بالعيادة.', bkCallOnly: 'هذا الرقم محلي ولا يعمل على واتساب من خارج البلد. اتصل بالعيادة لطلب الموعد.', cSearch: 'ابحث عن منشأة أو مدينة', located: 'تم تحديد موقعك (النقطة الزرقاء).', call: 'اتصال', wa: 'واتساب', mail: 'بريد إلكتروني',
     own: 'هل تملك عيادة؟', ownBody: 'الإدراج مجاني ولا يظهر شيء قبل التحقق منه معك.',
     foot: 'لا يُحجز شيء من هذه الصفحة.', other: 'English', otherCode: 'en',
     count: function (n) { return n + ' عيادات تجريبية'; }
@@ -46,14 +46,14 @@ var T = {
     sourceL: 'Official source', checked: 'Checked', real: 'facilities', realH: 'Facilities from their official sources', sampleH: 'Sample clinics (invented)',
     sampleWarn: 'These clinics are invented samples for demonstration. They are not real.', corr: 'Request a correction or removal', nfac: function (n) { return n + (n === 1 ? ' facility' : ' facilities'); },
     joinT: 'List your clinic for free', joinLede: 'Fill in your clinic details and they reach us directly. Nothing is shown before we review it and confirm with you.',
-    fName: 'Clinic name', fType: 'Type', fCountry: 'Country', fCity: 'City', fRegion: 'Region', regGov: 'Governorates', regArea: 'Greater Cairo areas', regPick: 'Choose a region', regionL: 'Region', fAddr: 'Address', fPhone: 'Phone', fEmail: 'Email',
+    fName: 'Clinic name', fType: 'Type', fCountry: 'Country', fCity: 'City', fHood: 'Area and neighbourhood (e.g. Khartoum, Arkoit, square 63)', fServ: 'Services (separate with commas)', fRegion: 'Region', regGov: 'Governorates', regArea: 'Greater Cairo areas', regPick: 'Choose a region', regionL: 'Region', fAddr: 'Address', fPhone: 'Phone', fEmail: 'Email',
     fWeb: 'Official website (if any)', fPrices: 'Prices (one service per line)', fConsent: 'I agree to list this clinic with the details above in the directory, and I can ask for removal at any time.',
     send: 'Send', sending: 'Sending...', sentOk: 'Sent. We will review your details and get back to you.', sentFail: 'The request was not sent. Please try again shortly.', missing: 'Please complete: name, country, address, a contact, and consent.',
     coming: 'Coming soon', demo: 'Sample data', live: 'Live', n0: 'No clinics yet',
     comingBody: 'There are no verified facilities for this country yet. Nothing is shown until its details are checked against an official source.',
     back: '\u2190 All countries', backC: '\u2190 Clinics', area: 'Your area', km: 'km from', sample: 'Sample',
     addr: 'Address', phone: 'Phone', email: 'Email', prices: 'Price list',
-    priceNote: 'Sample prices. In the real directory each clinic confirms its own.', call: 'Call', wa: 'WhatsApp', mail: 'Email',
+    priceNote: 'Sample prices. In the real directory each clinic confirms its own.', bkSent: 'WhatsApp opened with a ready message. The clinic only gets it once you press send, and it stays a request until the clinic replies.', bkName: 'Your name', bkPhone: 'Your phone', bkH: 'Request an appointment', bkReq: 'This is a request, not a confirmed booking', bkNote: 'The clinic itself will confirm or decline the time. We do not have its calendar and we do not store your details.', bkDay: 'Day', bkTime: 'Time', bkSend: 'Send booking request', bkMissing: 'Pick a day and time and enter your name and number.', bkFoot: 'This opens WhatsApp with a ready message that you edit and send yourself. If the number is not on WhatsApp, call the clinic.', bkCallOnly: 'This is a local number without a country code, so WhatsApp cannot open it. Call the clinic to ask for a time.', cSearch: 'Search a facility or city', located: 'Your location is the blue dot.', call: 'Call', wa: 'WhatsApp', mail: 'Email',
     own: 'Own a clinic?', ownBody: 'Listing is free and nothing appears before it is verified with you.',
     foot: 'Nothing is booked from this page.', other: 'العربية', otherCode: 'ar',
     count: function (n) { return n + ' sample clinics'; }
@@ -113,15 +113,13 @@ function homeView() {
 function countryView(d) {
   var real = d.real || [], samples = d.clinics || [];
   var segs = [['list', t('segList')]];
-  if (real.length) segs.push(['map', t('segMap')]);
   if (samples.length) segs.push(['sample', t('segSample')]);
   if (!segs.some(function (s) { return s[0] === state.seg; })) state.seg = 'list';
   var head = navbar({ title: loc(d.name), back: '#/', backLabel: t('allCountries') });
   var seg = segs.length > 1 ? '<div class="segmented" role="tablist">' + segs.map(function (s) {
     return '<button type="button" role="tab" data-seg="' + s[0] + '" aria-selected="' + (state.seg === s[0]) + '">' + s[1] + '</button>'; }).join('') + '</div>' : '';
   var body = '';
-  if (state.seg === 'map') {
-    body = '<div class="mapwrap"><div id="map" class="map tall" dir="ltr"></div></div><p class="foot">' + t('mapNote') + '</p>';
+  if (false) {
   } else if (state.seg === 'sample') {
     var a = state.area, areas = d.areas || [];
     var list = samples.slice().sort(function (x, y) { return x.distances[a] - y.distances[a]; });
@@ -131,8 +129,10 @@ function countryView(d) {
         return '<a class="row-link" href="#/c/' + d.code.toLowerCase() + '/' + esc(c.slug) + '"><span class="row-main"><span class="row-title">' + esc(loc(c.name)) + '</span><span class="row-sub">' + esc(loc(c.type)) + '</span></span><span class="row-detail">' + c.distances[a].toFixed(1) + ' ' + t('km') + ' ' + esc(loc(areas[a])) + '</span><span class="chev"></span></a>'; }).join('') + '</div>';
   } else {
     if (!real.length) body = callout(t('coming'), t('comingBody'));
-    else body = '<h2 class="sect">' + t('realH') + '</h2><div class="group">' + real.map(function (c) {
-      return '<a class="row-link" href="#/c/' + d.code.toLowerCase() + '/' + esc(c.slug) + '"><span class="row-main"><span class="row-title">' + esc(loc(c.name)) + '</span><span class="row-sub">' + esc(loc(c.type)) + ' \u00b7 ' + esc(loc(c.city)) + '</span></span><span class="chev"></span></a>'; }).join('') + '</div><p class="foot">' + t('warn') + '</p>';
+    else body = '<div class="mapwrap"><div id="map" class="map tall" dir="ltr"></div></div><p class="foot">' + t('mapNote') + '</p>' +
+      '<div class="search"><span class="search-ico"></span><input type="search" id="cq" placeholder="' + esc(t('cSearch')) + '" autocomplete="off" aria-label="' + esc(t('cSearch')) + '"></div>' +
+      '<h2 class="sect">' + t('realH') + '</h2><div class="group" id="clist">' + real.map(function (c) {
+      return '<a class="row-link" data-s="' + esc(norm(c.name.ar + ' ' + c.name.en + ' ' + (c.city.ar + ' ' + c.city.en) + ' ' + c.address)) + '" href="#/c/' + d.code.toLowerCase() + '/' + esc(c.slug) + '"><span class="row-main"><span class="row-title">' + esc(loc(c.name)) + '</span><span class="row-sub">' + esc(loc(c.type)) + ' \u00b7 ' + esc(loc(c.city)) + '</span></span><span class="chev"></span></a>'; }).join('') + '</div><p class="foot">' + t('warn') + '</p>';
   }
   return head + '<p class="fact">' + (real.length ? t('nfac')(real.length) : t('coming')) + '</p>' + seg + body +
     '<div class="group"><a class="row-link accent" href="#/join"><span class="row-main"><span class="row-title">' + t('joinT') + '</span></span><span class="chev"></span></a></div><p class="foot">' + t('foot') + '</p>';
@@ -156,12 +156,25 @@ function actionBtns(name, p) {
     (ph.intl ? '<a class="btn act-wa" target="_blank" rel="noopener" href="https://wa.me/' + ph.digits + '?text=' + encodeURIComponent(msg) + '">' + t('wa') + '</a>' : '') + '</div>';
 }
 
+function bookingBox(c) {
+  var ph = firstPhone(c.phone);
+  if (!ph) return '';
+  var head = '<h2 class="sect">' + t('bkH') + '</h2>';
+  var note = '<div class="note"><strong>' + t('bkReq') + '</strong><p>' + t('bkNote') + '</p></div>';
+  if (!ph.intl) return head + note + '<div class="actions"><a class="btn act-call" href="tel:' + esc(ph.tel) + '">' + t('call') + '</a></div><p class="foot">' + t('bkCallOnly') + '</p>';
+  var today = new Date(), iso = today.getFullYear() + '-' + ('0' + (today.getMonth() + 1)).slice(-2) + '-' + ('0' + today.getDate()).slice(-2);
+  return head + note + '<form id="bk-form" novalidate data-wa="' + ph.digits + '" data-clinic="' + esc(c.name.ar || c.name.en) + '"><div class="group">' +
+    irow(t('bkDay'), '<input name="day" type="date" min="' + iso + '">') + irow(t('bkTime'), '<input name="time" type="time">') +
+    irow(t('bkName'), inp('pname')) + irow(t('bkPhone'), inp('pphone', 'tel')) + '</div>' +
+    '<div id="bk-msg" class="note" role="status" hidden></div>' +
+    '<a class="btn act-wa" id="bk-send" target="_blank" rel="noopener" href="#">' + t('bkSend') + '</a></form><p class="foot">' + t('bkFoot') + '</p>';
+}
 function realSheet(d, c) {
   return { title: loc(c.name), html: '<p class="fact">' + esc(loc(c.type)) + ' \u00b7 ' + esc(loc(c.city)) + ', ' + esc(loc(d.name)) + '</p>' +
     actionBtns(c.name, c.phone) +
     kv((c.region ? [[t('regionL'), esc(loc(c.region) + (c.district ? ' \u00b7 ' + loc(c.district) : ''))]] : []).concat([[t('addr'), '<bdi>' + esc(c.address) + '</bdi>'], [t('phone'), '<bdi>' + esc(c.phone) + '</bdi>'],
       [t('sourceL'), '<a href="' + esc(c.source) + '" rel="noopener" target="_blank"><bdi>' + esc(c.source.replace(/^https?:\/\//, '')) + '</bdi></a>'], [t('checked'), '<bdi>' + esc(c.verified) + '</bdi>']])) +
-    '<a class="btn tinted" href="#/join">' + t('corr') + '</a>' };
+    bookingBox(c) + '<a class="btn tinted" href="#/join">' + t('corr') + '</a>' };
 }
 
 function sampleSheet(d, c) {
@@ -187,7 +200,7 @@ function joinSheet() {
   return { title: t('joinT'), html: '<p class="lede">' + t('joinLede') + '</p><form id="join-form" novalidate><div class="group">' +
     irow(t('fName'), inp('name')) + irow(t('fType'), inp('type')) +
     irow(t('fCountry'), '<select name="country">' + countries.map(function (c) { return '<option value="' + esc(c.name.en) + '">' + esc(loc(c.name)) + '</option>'; }).join('') + '</select>') +
-    '<div id="regrow" hidden>' + irow(t('fRegion'), regionSelect()) + '</div><div id="cityrow">' + irow(t('fCity'), inp('city')) + '</div>' + irow(t('fAddr'), inp('address')) + irow(t('fPhone'), inp('phone', 'tel')) + irow(t('fEmail'), inp('email', 'email')) + irow(t('fWeb'), inp('website', 'url')) +
+    '<div id="regrow" hidden>' + irow(t('fRegion'), regionSelect()) + '</div><div id="cityrow">' + irow(t('fCity'), inp('city')) + '</div>' + irow(t('fAddr'), inp('address')) + irow(t('fHood'), inp('neighborhood')) + irow(t('fServ'), inp('services')) + irow(t('fPhone'), inp('phone', 'tel')) + irow(t('fEmail'), inp('email', 'email')) + irow(t('fWeb'), inp('website', 'url')) +
     '</div><h2 class="sect">' + t('fPrices') + '</h2><div class="group"><textarea name="prices" rows="3" class="ta"></textarea></div>' +
     '<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">' +
     '<div class="group"><label class="irow switchrow"><span class="ilabel wrap">' + t('fConsent') + '</span><input type="checkbox" name="consent" class="switch"></label></div>' +
@@ -237,7 +250,7 @@ function route() {
       var r = m[2] && (d.real || []).filter(function (x) { return x.slug === m[2]; })[0];
       var s = m[2] && d.clinics.filter(function (x) { return x.slug === m[2]; })[0];
       app.innerHTML = countryView(d);
-      if (state.seg === 'map') initMap({ cc: m[1] });
+      if (document.getElementById('map')) initMap({ cc: m[1] });
       watchScroll();
       var base = '#/c/' + m[1];
       if (r) openSheet(realSheet(d, r), base); else if (s) { state.seg = 'sample'; app.innerHTML = countryView(d); watchScroll(); openSheet(sampleSheet(d, s), base); } else closeSheet();
@@ -296,6 +309,7 @@ function showNearby(items, title) {
 }
 function showAll() {
   var m = mapState.map; if (!m) return;
+  if (!mapState.cc) { m.fitBounds([[-12, -17], [37, 60]], { padding: [4, 4] }); return; }
   var pts = (mapState.groups || []).map(function (g) { return g.ll; });
   if (pts.length > 1) m.fitBounds(LF.latLngBounds(pts).pad(0.25), { maxZoom: 10 });
   else if (pts.length === 1) m.setView(pts[0], 10);
@@ -307,7 +321,8 @@ function initMap(opts) {
   var el = document.getElementById('map');
   if (!el) return;
   if (!LF) { el.style.display = 'none'; return; }
-  var m = mapState.map = LF.map(el, { zoomControl: false, worldCopyJump: true, tap: true }).setView([27, 30], 4);
+  var m = mapState.map = LF.map(el, { zoomControl: false, worldCopyJump: true, tap: true, zoomSnap: 0.25 });
+  if (!opts.cc) m.fitBounds([[-12, -17], [37, 60]], { padding: [4, 4] }); else m.setView([27, 30], 4);
   LF.control.zoom({ position: 'bottomright' }).addTo(m);
   LF.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(m);
   if (!opts.cc) setFull(false);
@@ -334,12 +349,19 @@ function renderPins() {
   layer.clearLayers();
   var z = m.getZoom();
   var hint = document.getElementById('map-hint');
-  if (z <= 5) {
-    var byC = {};
-    mapState.groups.forEach(function (g) { var cc = g.items[0].d.code; var o = byC[cc] = byC[cc] || { n: 0, la: 0, lo: 0, g: 0, name: g.items[0].d.name }; o.n += g.items.length; o.la += g.ll[0]; o.lo += g.ll[1]; o.g += 1; });
-    Object.keys(byC).forEach(function (cc) {
-      var o = byC[cc], ll = [o.la / o.g, o.lo / o.g];
-      LF.marker(ll, { icon: countIcon(o.n, 'c1'), title: loc(o.name) }).addTo(layer).bindTooltip(loc(o.name)).on('click', function () { m.setView(ll, 7); });
+  if (z <= 5 && !mapState.cc) {
+    var placed = [], cw = 78, ch = 24, full = !!document.getElementById('mapwrap') && document.getElementById('mapwrap').classList.contains('is-full');
+    var cnt = {};
+    (mapState.groups || []).forEach(function (g) { g.items.forEach(function (x) { cnt[x.d.code] = (cnt[x.d.code] || 0) + 1; }); });
+    countries.slice().sort(function (a, b) { return b.lat - a.lat; }).forEach(function (c) {
+      var p = m.latLngToLayerPoint([c.lat, c.lon]), tries = 0;
+      var clash = function () { return placed.some(function (q) { return Math.abs(q.x - p.x) < cw && Math.abs(q.y - p.y) < ch; }); };
+      while (clash() && tries < 12) { p = LF.point(p.x, p.y + ch); tries++; }
+      placed.push(p);
+      var n = cnt[c.code] || 0;
+      var html = '<span class="ccard' + (n ? '' : ' soon') + '" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') + '">' + esc(loc(c.name)) + (n ? ' <b>' + n + '</b>' : '') + '</span>';
+      LF.marker(m.layerPointToLatLng(p), { icon: LF.divIcon({ className: 'pin-wrap', html: html, iconSize: [0, 0] }), title: loc(c.name), keyboard: true }).addTo(layer)
+        .on('click', function () { location.hash = '#/c/' + c.code.toLowerCase(); });
     });
   } else if (z <= 10) {
     mapState.groups.forEach(function (g) {
@@ -387,7 +409,7 @@ function startLocate() {
       mapState.user = LF.circleMarker(ll, { radius: 8, color: '#ffffff', weight: 3, fillColor: '#1b6ca8', fillOpacity: 1 }).addTo(m);
       mapState.acc = LF.circle(ll, { radius: pos.coords.accuracy || 50, color: '#1b6ca8', weight: 1, fillOpacity: 0.1 }).addTo(m);
     } else { mapState.user.setLatLng(ll); mapState.acc.setLatLng(ll).setRadius(pos.coords.accuracy || 50); }
-    if (first) { first = false; m.setView(ll, 11); setStatus(t('following')); }
+    if (first) { first = false; mapState.follow = false; setStatus(t('located')); addRecenter(); }
     else if (mapState.follow) m.panTo(ll);
     loadAll().then(function (all) {
       var list = all.items.filter(function (x) { return x.c.geo; }).map(function (x) { x.km = haversine(ll[0], ll[1], x.c.geo.lat, x.c.geo.lon); return x; })
@@ -458,7 +480,7 @@ document.addEventListener('submit', function (e) {
   if (!v('name') || !v('address') || !(v('phone') || v('email')) || !f.elements.consent.checked) { msg.hidden = false; msg.textContent = t('missing'); return; }
   btn.disabled = true; msg.hidden = false; msg.textContent = t('sending');
   var body = { access_key: FORM_KEY, subject: 'New clinic listing request: ' + v('name'), from_name: 'Clinic directory',
-    name: v('name'), type: v('type'), country: v('country'), city: (f.elements.country.value === 'Egypt' && v('region')) ? v('region') : v('city'), region: f.elements.country.value === 'Egypt' ? v('region') : '', address: v('address'), phone: v('phone'), email: v('email'),
+    name: v('name'), type: v('type'), country: v('country'), city: (f.elements.country.value === 'Egypt' && v('region')) ? v('region') : v('city'), region: f.elements.country.value === 'Egypt' ? v('region') : '', address: v('address'), neighborhood: v('neighborhood'), services: v('services'), phone: v('phone'), email: v('email'),
     website: v('website'), prices: v('prices'), consent: 'yes', page_language: lang, botcheck: f.elements.botcheck.checked ? 'on' : '' };
   fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) })
     .then(function (r) { return r.json(); })
@@ -475,6 +497,26 @@ function syncRegion(f) {
   var eg = f.elements.country.value === 'Egypt', rr = document.getElementById('regrow'), cr = document.getElementById('cityrow');
   if (rr) rr.hidden = !eg; if (cr) cr.hidden = eg;
 }
+document.addEventListener('input', function (e) {
+  if (e.target.id !== 'cq') return;
+  var n = norm(e.target.value);
+  [].forEach.call(document.querySelectorAll('#clist .row-link'), function (a) { a.hidden = !!n && a.getAttribute('data-s').indexOf(n) < 0; });
+});
+function bkUpdate(f) {
+  var v = function (n) { return (f.elements[n].value || '').trim(); };
+  var ok = v('day') && v('time') && v('pname') && v('pphone');
+  var msg = 'السلام عليكم، أرغب في طلب موعد في ' + f.getAttribute('data-clinic') + ' يوم ' + v('day') + ' الساعة ' + v('time') + '. الاسم: ' + v('pname') + '. هاتفي: ' + v('pphone') + '. هل يناسبكم هذا الموعد؟ شكرًا. (طلب من دليل العيادات، وليس حجزًا مؤكدًا)';
+  var a = document.getElementById('bk-send');
+  a.href = ok ? 'https://wa.me/' + f.getAttribute('data-wa') + '?text=' + encodeURIComponent(msg) : '#';
+  return ok;
+}
+document.addEventListener('input', function (e) { if (e.target.form && e.target.form.id === 'bk-form') bkUpdate(e.target.form); });
+document.addEventListener('change', function (e) { if (e.target.form && e.target.form.id === 'bk-form') bkUpdate(e.target.form); });
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('#bk-send'); if (!a) return;
+  var f = document.getElementById('bk-form'), m = document.getElementById('bk-msg');
+  if (!bkUpdate(f)) { e.preventDefault(); m.hidden = false; m.textContent = t('bkMissing'); } else { m.hidden = false; m.textContent = t('bkSent'); }
+});
 document.addEventListener('change', function (e) { if (e.target.name === 'country' && e.target.form && e.target.form.id === 'join-form') syncRegion(e.target.form); });
 document.addEventListener('click', function (e) {
   var el = e.target.closest('[data-lang], [data-area], [data-seg], [data-back], [data-close]');
