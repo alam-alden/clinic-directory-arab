@@ -109,3 +109,20 @@ form.s-form input,form.s-form textarea,form.s-form select{font:inherit;font-size
 .s-out.on{display:block}
 
 .cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:12px 0 18px}
+/* filter bar: chips + selects */
+.fbar{margin:12px 0 10px}
+.fbar .chips{margin:0 0 8px}
+.fsel{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fsel label{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--label2);background:var(--card);border:1px solid var(--sep);border-radius:9px;padding:5px 9px}
+.fsel label small{color:var(--label2);opacity:.75;font-size:10.5px}
+.fsel select{border:0;background:transparent;font:inherit;font-size:12.5px;color:var(--label);outline:none;max-width:190px}
+.fcount{margin-inline-start:auto;font-size:12px;color:var(--label2)}
+.fcount b{color:var(--label);font-variant-numeric:tabular-nums}
+.fhint{margin:6px 0 0;font-size:11.5px;color:var(--label2)}
+.spchip{display:inline-block;margin-inline-start:6px;font-size:10.5px;font-weight:600;color:#0B5B8C;background:rgba(0,122,255,.09);border:1px solid rgba(0,122,255,.18);border-radius:5px;padding:0 5px;vertical-align:2px}
+html[data-theme="dark"] .spchip{color:#7FC4F5;background:rgba(0,122,255,.14);border-color:rgba(122,196,245,.25)}
+td.src a{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;color:var(--label2);text-decoration:none}
+td.src a:hover{color:var(--blue)}
+td.src .dim{font-size:10.5px}
+.cov{margin:10px 0 0;font-size:12.5px}
+.cov b{display:block;margin-bottom:2px}
